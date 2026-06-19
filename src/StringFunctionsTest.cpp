@@ -73,7 +73,7 @@ int main(){
    test(testNum++, correct, StringFunctions::myStringLen("aaa"), 3); // 4
    test(testNum++, correct, StringFunctions::myStringLen(""), 0); // 5
    test(testNum++, correct, StringFunctions::myStringLen("fun"), 3); // 6
-   test(testNum++, correct, StringFunctions::myStringLen("some super duper long string that does not say anything important at all."), 72); // 7
+   test(testNum++, correct, StringFunctions::myStringLen("some super duper long string that does not say anything important at all."), 73); // 7
    test(testNum++, correct, StringFunctions::myStringLen("just a few more strings"), 23); // 8
    test(testNum++, correct, StringFunctions::myStringLen("It should handle !@#$%^&*"), 25); // 9
    test(testNum++, correct, StringFunctions::myStringLen("Yeah!"), 5);  // 10
