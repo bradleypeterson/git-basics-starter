@@ -1,5 +1,11 @@
 #include "StringFunctions.h"
 
-int StringFunctions::myStringLen(const char* str){
-   return -1;
+int StringFunctions::myStringLen(const char* str) {
+  int length{ 0 };
+
+  while (str[length] != '\0') {
+    length++;
+  }
+
+  return length;
 }
